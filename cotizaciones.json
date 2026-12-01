@@ -3,228 +3,222 @@
     {
       "symbol": "GMC.B",
       "price": "8.000",
-      "volume": "1.071",
+      "volume": "1",
       "variation": "0%"
     },
     {
       "symbol": "GZL",
-      "price": "1.250",
-      "volume": "13.269",
-      "variation": "0%"
+      "price": "1.400",
+      "volume": "1.642",
+      "variation": "12%"
     },
     {
       "symbol": "ICP.B",
       "price": "115,3",
-      "volume": "631",
+      "volume": "1.243",
       "variation": "0%"
     },
     {
       "symbol": "IVC.A",
       "price": "1.400",
-      "volume": "50",
+      "volume": "42",
       "variation": "0%"
     },
     {
       "symbol": "IVC.B",
       "price": "820",
-      "volume": "57",
+      "volume": "259",
       "variation": "0%"
     },
     {
       "symbol": "MPA",
-      "price": "200",
-      "volume": "3.566",
-      "variation": "2,04%"
+      "price": "230",
+      "volume": "17.892",
+      "variation": "15%"
     },
     {
       "symbol": "MTC.B",
       "price": "134",
-      "volume": "50.778",
+      "volume": "80.285",
       "variation": "0%"
     },
     {
       "symbol": "MVZ.A",
-      "price": "15.250",
-      "volume": "128",
-      "variation": "-10,7%"
+      "price": "14.300",
+      "volume": "369",
+      "variation": "-7,23%"
     },
     {
       "symbol": "MVZ.B",
-      "price": "9.200",
-      "volume": "936",
-      "variation": "2,22%"
+      "price": "9.349",
+      "volume": "358",
+      "variation": "1,62%"
     },
     {
       "symbol": "PCP.B",
-      "price": "167",
-      "volume": "20.114",
-      "variation": "0%"
+      "price": "190",
+      "volume": "9.487",
+      "variation": "13,77%"
     },
     {
       "symbol": "PGR",
-      "price": "176",
-      "volume": "3.335",
-      "variation": "0,57%"
-    },
-    {
-      "symbol": "PIV.B",
-      "price": "51.899",
-      "volume": "7",
-      "variation": "0%"
+      "price": "171",
+      "volume": "7.266",
+      "variation": "-3,84%"
     },
     {
       "symbol": "PTN",
-      "price": "1.640",
-      "volume": "582",
-      "variation": "-3,38%"
+      "price": "1.595",
+      "volume": "2.749",
+      "variation": "-3,74%"
     },
     {
       "symbol": "RST",
-      "price": "775",
-      "volume": "4.072",
-      "variation": "-5,91%"
+      "price": "800",
+      "volume": "2.897",
+      "variation": "3,23%"
     },
     {
       "symbol": "RST.B",
-      "price": "556",
-      "volume": "81.137",
-      "variation": "0,18%"
+      "price": "579,99",
+      "volume": "1.911",
+      "variation": "4,31%"
     },
     {
       "symbol": "SVS",
-      "price": "1.517",
-      "volume": "4.407",
-      "variation": "0%"
+      "price": "1.504",
+      "volume": "3.128",
+      "variation": "-1,86%"
     },
     {
       "symbol": "TDV.D",
-      "price": "1.379",
-      "volume": "3.071",
-      "variation": "0%"
+      "price": "1.370",
+      "volume": "3.704",
+      "variation": "-1,65%"
     },
     {
       "symbol": "TPG",
-      "price": "10,9",
-      "volume": "32.290",
-      "variation": "0%"
+      "price": "10,7",
+      "volume": "48.173",
+      "variation": "-2,83%"
     },
     {
       "symbol": "VNA.B",
       "price": "65",
-      "volume": "1.120",
+      "volume": "1.161",
       "variation": "0%"
     },
     {
       "symbol": "IBC",
-      "price": "9.187,43",
+      "price": "8.965,95",
       "volume": "0",
       "variation": "0%"
     },
     {
       "symbol": "I.FINANCIE",
-      "price": "18.165,46",
+      "price": "17.572,36",
       "volume": "0",
       "variation": "0%"
     },
     {
       "symbol": "I.INDUSTR",
-      "price": "3.241,74",
+      "price": "3.295",
       "volume": "0",
       "variation": "0%"
     },
     {
       "symbol": "ABC.A",
-      "price": "2.700",
-      "volume": "793",
-      "variation": "0%"
+      "price": "2.695",
+      "volume": "741",
+      "variation": "-1,19%"
     },
     {
       "symbol": "ARC.B",
       "price": "1.300",
-      "volume": "5",
+      "volume": "16",
       "variation": "0%"
     },
     {
       "symbol": "BNC",
-      "price": "237,45",
-      "volume": "111.107",
-      "variation": "-1,23%"
+      "price": "233",
+      "volume": "72.799",
+      "variation": "-2,87%"
     },
     {
       "symbol": "BPV",
-      "price": "3.350,5",
-      "volume": "5.181",
-      "variation": "-12,57%"
+      "price": "3.200",
+      "volume": "9.895",
+      "variation": "-5,49%"
     },
     {
       "symbol": "BVCC",
-      "price": "940",
-      "volume": "96.205",
-      "variation": "2,17%"
+      "price": "915",
+      "volume": "23.343",
+      "variation": "-0,66%"
     },
     {
       "symbol": "BVL",
-      "price": "2.067,99",
-      "volume": "2.498",
-      "variation": "-1,1%"
+      "price": "2.100",
+      "volume": "6.317",
+      "variation": "1,55%"
     },
     {
       "symbol": "CCP.B",
-      "price": "680",
-      "volume": "750",
-      "variation": "-3,58%"
+      "price": "660",
+      "volume": "1.141",
+      "variation": "-3,94%"
     },
     {
       "symbol": "CCR",
       "price": "8.957,66",
-      "volume": "5",
+      "volume": "10",
       "variation": "0%"
     },
     {
       "symbol": "CGQ",
-      "price": "2.273",
-      "volume": "2",
-      "variation": "0%"
+      "price": "2.350",
+      "volume": "573",
+      "variation": "3,39%"
     },
     {
       "symbol": "CRM.A",
-      "price": "735",
-      "volume": "605",
-      "variation": "0%"
+      "price": "759,9",
+      "volume": "947",
+      "variation": "3,39%"
     },
     {
       "symbol": "DOM",
       "price": "1.085",
-      "volume": "1.101",
+      "volume": "345",
       "variation": "0%"
     },
     {
       "symbol": "EFE",
       "price": "210",
-      "volume": "2.487",
-      "variation": "10,53%"
+      "volume": "4.107",
+      "variation": "0%"
     },
     {
       "symbol": "ENV",
       "price": "1.200",
-      "volume": "1.090",
+      "volume": "2.004",
       "variation": "0%"
     },
     {
       "symbol": "FNC",
       "price": "3.000",
-      "volume": "72",
+      "volume": "69",
       "variation": "0%"
     },
     {
       "symbol": "FNV",
-      "price": "82,75",
-      "volume": "2.430",
-      "variation": "0%"
+      "price": "86,5",
+      "volume": "7.160",
+      "variation": "4,53%"
     }
   ],
   "marketStatus": "CERRADO",
-  "marketDate": "27-11-2026",
-  "capturedAt": "2026-11-27T22:54:59.650Z",
+  "marketDate": "01-12-2026",
+  "capturedAt": "2026-12-01T04:56:31.542Z",
   "source": "https://www.bolsadecaracas.com/"
 }
