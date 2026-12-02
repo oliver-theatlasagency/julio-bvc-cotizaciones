@@ -45,7 +45,20 @@ async function capture(env) {
   console.log(JSON.stringify({event:'capture_saved',capturedAt:last.capturedAt,count:last.items.length,marketDate:last.marketDate,valid}));
 }
 export default {
-  async scheduled(controller,env,ctx) { await capture(env); },
+  async scheduled(controller,env,ctx) {
+    if (controller.cron !== '0 13 * * MON-FRI' && controller.cron !== '30 14 * * MON-FRI') {
+      const scheduled = new Date(controller.scheduledTime);
+      const cutoff = new Date(controller.scheduledTime);
+      cutoff.setUTCHours(scheduled.getUTCHours() >= 14 && scheduled.getUTCMinutes() >= 30 ? 14 : 13,
+        scheduled.getUTCHours() >= 14 && scheduled.getUTCMinutes() >= 30 ? 30 : 0, 0, 0);
+      const previous = await env.QUOTES.get('latest', 'json');
+      if (previous && Date.parse(previous.capturedAt) >= cutoff.getTime() && previous.items?.length >= 10) {
+        console.log(JSON.stringify({event:'retry_not_needed',capturedAt:previous.capturedAt}));
+        return;
+      }
+    }
+    await capture(env);
+  },
   async fetch(request,env) {
     if(request.method!=='GET') return new Response('Method not allowed',{status:405});
     if(new URL(request.url).pathname==='/diagnostico') {
