@@ -18,6 +18,15 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
+      - name: Evitar respaldos programados demasiado tardíos
+        if: github.event_name == 'schedule'
+        run: |
+          now=$(date -u +%s)
+          target=$(date -u -d 'today 14:30' +%s)
+          if [ "$now" -lt "$target" ] || [ "$now" -gt "$((target + 1800))" ]; then
+            echo "::error::Ejecución fuera de horario; se conserva la copia anterior."
+            exit 1
+          fi
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
