@@ -35,7 +35,7 @@ try {
       const status = headerText.match(/SITUACIÓN DEL MERCADO:\s*(ABIERTO|CERRADO)\s*(\d{2}-\d{2}-\d{4})/i);
       return { items: [...found.values()], marketStatus: status?.[1] ?? null, marketDate: status?.[2] ?? null };
     });
-    if (sample.items.length >= 1 && sample.marketDate && sample.marketStatus) last = { ...sample, capturedAt: new Date().toISOString(), source };
+    if (sample.items.length >= 10 && sample.items.some(item => item.symbol === 'IBC') && sample.marketDate && sample.marketStatus) last = { ...sample, capturedAt: new Date().toISOString(), source };
     const remaining = end - Date.now();
     if (remaining > 0) await new Promise(resolve => setTimeout(resolve, Math.min(30000, remaining)));
   } while (Date.now() < end);
